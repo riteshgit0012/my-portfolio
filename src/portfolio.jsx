@@ -1,3 +1,4 @@
+import photo from "./assets/photo.jpg";
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence, useScroll, useSpring } from 'framer-motion';
 import { 
@@ -670,14 +671,13 @@ const Hero = () => {
                 
                 {/* Main Image Container */}
                 <div className="relative w-80 h-80 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-zinc-800 shadow-2xl">
-                  <img 
-                    src="/src/assets/photo.jpg" 
-                    alt="Ritesh"
-                    className="w-full h-full object-cover"
-                    onError={(e) => {
-                      e.target.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800";
-                    }}
-                  />
+
+                 <img src={photo} alt="Ritesh"  className="w-full h-full object-cover" onError={(e) => {e.target.src = "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=800";
+  }}
+/>
+
+
+
                   {/* Overlay Gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-zinc-950/60 via-transparent to-transparent" />
                 </div>
