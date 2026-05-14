@@ -664,7 +664,7 @@ const Hero = () => {
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.8, delay: 0.2 }}
-              className="order-1 lg:order-2 flex justify-center mb-8 lg:mb-0 px-8 sm:px-12"
+              className="order-1 lg:order-2 flex justify-center mb-8 lg:mb-0"
             >
               <TiltCard className="relative">
                 {/* Glow Effect */}
@@ -1384,7 +1384,7 @@ const Footer = () => {
             viewport={{ once: true }}
             className="text-zinc-500 text-xs sm:text-sm text-center"
           >
-            © {new Date().getFullYear()} Ritesh. Built with language and passion. All rights reserved.
+            © {new Date().getFullYear()} Ritesh. Built with React + Vite + Tailwind CSS
           </motion.p>
 
           <motion.div 
